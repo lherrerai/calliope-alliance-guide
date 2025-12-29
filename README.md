@@ -1,1 +1,0 @@
-# calliope-alliance-guide
